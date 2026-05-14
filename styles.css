@@ -1,0 +1,50 @@
+body {
+  color: rgb(0, 9, 90);
+  background: rgb(164, 200, 255);
+  margin: 0px;
+  font-family: "Chakra Petch", sans-serif;
+  margin-bottom: 100px;
+}
+
+
+
+
+header {
+  border-bottom: solid 2px rgb(0, 9, 90);
+  padding: 20px;
+  font-size: 32px;
+  color: rgb(0, 9, 90);
+  font-weight: bold;
+}
+
+
+
+
+/* Para colocar as capas lado a lado */
+.categoria-videos {
+   display: flex;
+   overflow-x: auto; /* Cria barra de rolagem lateral se necessário */
+   gap: 15px;
+   padding: 20px 0;
+}
+
+
+.categoria-videos img {
+   height: 180px;
+   border-radius: 10px;
+   transition: transform 0.3s;
+}
+
+
+.categoria-videos img:hover {
+   transform: scale(1.1); /* Efeito de zoom ao passar o mouse */
+   border: 2px solid #6da6f0;
+}
+
+
+/* Estilo para o vídeo principal */
+.img-destaque {
+   width: 100%;
+   max-width: 700px;
+   border-radius: 15px;
+}
